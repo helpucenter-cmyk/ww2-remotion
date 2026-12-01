@@ -1,0 +1,23 @@
+{
+  "name": "ww2-causes-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render WW2Causes out/ww2-causes.mp4"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.15.19",
+    "@remotion/cli": "4.0.250",
+    "@remotion/three": "4.0.250",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "remotion": "4.0.250",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.48",
+    "@types/three": "0.160.0",
+    "typescript": "5.3.3"
+  }
+}
